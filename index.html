@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Birthday!</title>
+    <style>
+        body { background: #ffe4e1; text-align: center; font-family: 'Arial', sans-serif; overflow: hidden; }
+        .container { margin-top: 20vh; }
+        h1 { color: #ff69b4; animation: bounce 2s infinite; }
+        p { font-size: 1.2rem; color: #555; }
+        .btn { background: #ff69b4; color: white; border: none; padding: 10px 20px; border-radius: 20px; cursor: pointer; }
+        @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-20px); } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 id="title">Klik Tombol di Bawah! 🎁</h1>
+        <p id="message"></p>
+        <button class="btn" onclick="start()">Buka Ucapan</button>
+    </div>
+
+    <script>
+        function start() {
+            document.getElementById('title').innerText = "Selamat Ulang Tahun! 🎉";
+            document.getElementById('message').innerText = "Semoga harimu menyenangkan dan semua impianmu tercapai. Kamu luar biasa!";
+            alert("Ciyee yang ulang tahun! 🎂");
+        }
+    </script>
+</body>
+</html>
